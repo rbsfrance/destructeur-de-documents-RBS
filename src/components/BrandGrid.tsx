@@ -7,13 +7,13 @@ interface BrandGridProps {
 }
 
 const BRAND_LOGOS: Record<string, string> = {
-  Dahle: '/logos/dahle.png',
-  Rexel: '/logos/rexel.png',
-  Intimus: '/logos/intimus.png',
-  Fellowes: '/logos/fellowes.png',
-  IDEAL: '/logos/ideal.png',
-  HSM: '/logos/hsm.png',
-  Leitz: '/logos/leitz.png',
+  Dahle: 'https://rbs-france.fr/destruc-doc-fr/logos/dahle.png',
+  Rexel: 'https://rbs-france.fr/destruc-doc-fr/logos/rexel.png',
+  Intimus: 'https://rbs-france.fr/destruc-doc-fr/logos/intimus.png',
+  Fellowes: 'https://rbs-france.fr/destruc-doc-fr/logos/fellowes.png',
+  IDEAL: 'https://rbs-france.fr/destruc-doc-fr/logos/ideal.png',
+  HSM: 'https://rbs-france.fr/destruc-doc-fr/logos/hsm.png',
+  Leitz: 'https://rbs-france.fr/destruc-doc-fr/logos/leitz.png',
 };
 
 export function BrandGrid({ selectedBrand, onBrandSelect }: BrandGridProps) {
